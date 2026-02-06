@@ -60,9 +60,9 @@ def factorial(n):
     # define a variable just before a for loop 
     # modify that var in each iteration
     accumulator = 1
-    for i in range(i, n+1):
-        accumulator *= 1
-        return accumulator
+    for i in range(1, n+1):
+        accumulator *= i
+    return accumulator
 
 """
 def largest(xs):
