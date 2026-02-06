@@ -70,3 +70,4 @@ To fix this, you must:
 1. enable github actions through the web interface
 1. modify the `README.md` file so that the image points to your repository instead of mine
 1. Rerun the add/commit/push commands to upload your changes to github
+# lab02-doctests
